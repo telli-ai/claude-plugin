@@ -2,7 +2,10 @@
   "mcpServers": {
     "telli": {
       "type": "http",
-      "url": "https://mcp.telli.com/mcp"
+      "url": "https://mcp.telli.com/mcp",
+      "oauth": {
+        "clientId": "telli-claude-plugin"
+      }
     }
   }
 }
