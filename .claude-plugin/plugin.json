@@ -3,9 +3,9 @@
   "displayName": "telli",
   "version": "1.0.0",
   "license": "MIT",
-  "description": "Connect Claude to telli",
+  "description": "Manage and improve telli agents, build workflows, and review conversations in Claude. telli’s built-in EU AI Act check flags missing AI disclosures in greetings, and by default new agents ask for consent before recording the person they call.",
   "author": {
-    "name": "telli"
+    "name": "telli technologies GmbH"
   },
   "repository": "https://github.com/telli-ai/claude-plugin",
   "homepage": "https://www.telli.com",
